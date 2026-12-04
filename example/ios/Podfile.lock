@@ -1,0 +1,33 @@
+PODS:
+  - Flutter (1.0.0)
+  - flutter_idensic_mobile_sdk_plugin (1.47.1):
+    - Flutter
+    - IdensicMobileSDK (= 1.47.1)
+  - IdensicMobileSDK (1.47.1):
+    - IdensicMobileSDK/Default (= 1.47.1)
+  - IdensicMobileSDK/Core (1.47.1)
+  - IdensicMobileSDK/Default (1.47.1):
+    - IdensicMobileSDK/Core
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - flutter_idensic_mobile_sdk_plugin (from `.symlinks/plugins/flutter_idensic_mobile_sdk_plugin/ios`)
+
+SPEC REPOS:
+  https://github.com/sumsub/Specs.git:
+    - IdensicMobileSDK
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  flutter_idensic_mobile_sdk_plugin:
+    :path: ".symlinks/plugins/flutter_idensic_mobile_sdk_plugin/ios"
+
+SPEC CHECKSUMS:
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  flutter_idensic_mobile_sdk_plugin: 81b8da92612789defde55f5013b112fac4ca4e85
+  IdensicMobileSDK: 1a9e9b2f8e407c88de716522123456371741c029
+
+PODFILE CHECKSUM: 33853adf8a44417be71d14913e2a608af60ae844
+
+COCOAPODS: 1.16.2
